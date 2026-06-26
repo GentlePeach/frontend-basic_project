@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giới thiệu - AI Telehealth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-slate-50 flex flex-col min-h-screen justify-between relative">
+
+    <!-- HEADER (ĐỒNG BỘ TRANG CHỦ) -->
+    <header class="w-full bg-white shadow-sm sticky top-0 z-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between">
+                <div class="flex flex-shrink-0 items-center">
+                    <a href="index.html" class="flex items-center">
+                        <div>
+                            <span class="text-xl font-bold tracking-tight text-slate-800 block leading-none">HealthTech</span>
+                            <span class="text-[10px] text-sky-500 tracking-widest uppercase font-semibold">Bệnh viện quốc tế</span>
+                        </div>
+                    </a>
+                </div>
+
+                <nav class="hidden lg:flex space-x-8 font-medium text-slate-600">
+                    <a href="index.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Trang chủ</a>
+                    <a href="gioi-thieu.html" class="text-sky-600 border-b-2 border-sky-500 px-1 py-2 text-sm font-semibold">Giới thiệu</a>
+
+                    <div class="relative group">
+                        <button class="hover:text-sky-600 flex items-center space-x-1 px-1 py-2 text-sm">
+                            <span>Chuyên khoa</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
+                        </button>
+                        <div class="absolute top-full left-0 w-64 bg-white border border-slate-100 shadow-xl rounded-xl py-2 mt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <a href="chuyen-khoa.html#tim-mach" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Tim Mạch</a>
+                            <a href="chuyen-khoa.html#nhi" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Nhi</a>
+                            <a href="chuyen-khoa.html#san-phu" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Sản Phụ</a>
+                            <a href="chuyen-khoa.html#ai-tech" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Xét nghiệm & Chẩn đoán bằng AI</a>
+                        </div>
+                    </div>
+
+                    <a href="bac-si.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Đội ngũ bác sĩ</a>
+                    <a href="tin-tuc.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Tin tức</a>
+                    <a href="lien-he.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Liên hệ</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <a href="index.html#booking-section" class="hidden sm:inline-flex items-center justify-center rounded-xl bg-sky-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-sky-200 hover:bg-sky-600 transition-all">
+                        <i class="fa-solid fa-calendar-check mr-2"></i> Đặt lịch khám
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG CHÍNH BỔ SUNG PHONG PHÚ -->
+    <main class="flex-1 w-full space-y-24 py-16">
+        
+        <!-- Khối 1: Tổng quan (Story) -->
+        <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-6">
+                    <span class="text-xs font-bold text-sky-500 uppercase tracking-widest block">Câu chuyện thương hiệu</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold text-slate-900 leading-tight">Hệ thống Y tế Số Tiên phong Ứng dụng Trí tuệ Nhân tạo</h1>
+                    <p class="text-slate-600 leading-relaxed">Được thành lập với sứ mệnh mang đến dịch vụ y tế đẳng cấp quốc tế, HealthTech tự hào là bệnh viện đầu tiên tại Việt Nam tích hợp sâu giải pháp AI thông minh vào chẩn đoán lâm sàng và giải pháp phòng khám từ xa (Telehealth).</p>
+                    <div class="border-l-4 border-sky-500 pl-4 italic text-slate-500 bg-slate-100/50 py-3 rounded-r-lg">"Sức khỏe của bạn - Sứ mệnh và Trách nhiệm cao cả của đội ngũ chuyên gia HealthTech."</div>
+                    <p class="text-slate-600 leading-relaxed">Chúng tôi cam kết không ngừng đổi mới công nghệ, nâng cao y đức để đồng hành cùng người bệnh trên mọi hành trình bảo vệ và nâng niu sức khỏe Việt.</p>
+                </div>
+                <div class="relative rounded-3xl overflow-hidden shadow-lg border border-slate-100">
+                    <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=800&q=80" alt="Bệnh viện" class="w-full h-[350px] sm:h-[400px] object-cover">
+                </div>
+            </div>
+        </section>
+
+        <!-- Khối 2: Tầm nhìn & Sứ mệnh (Nền màu xám nhẹ tạo nhịp điệu phân tách) -->
+        <section class="bg-slate-100/60 py-16">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Tầm nhìn -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100/80">
+                        <div class="w-12 h-12 bg-sky-50 text-sky-500 rounded-xl flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-eye"></i></div>
+                        <h2 class="text-xl font-bold text-slate-900 mb-3">Tầm nhìn chiến lược</h2>
+                        <p class="text-sm text-slate-600 leading-relaxed">Trở thành biểu tượng y tế số hàng đầu Đông Nam Á vào năm 2030, dẫn đầu xu hướng bệnh viện thông minh không giấy tờ, mang lại trải nghiệm y tế không rào cản cho mọi tầng lớp nhân dân.</p>
+                    </div>
+                    <!-- Sứ mệnh -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100/80">
+                        <div class="w-12 h-12 bg-emerald-50 text-emerald-500 rounded-xl flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-bullseye"></i></div>
+                        <h2 class="text-xl font-bold text-slate-900 mb-3">Sứ mệnh lịch sử</h2>
+                        <p class="text-sm text-slate-600 leading-relaxed">Ứng dụng tinh hoa công nghệ toàn cầu nhằm tối ưu hóa chi phí và thời gian chẩn đoán, nâng cao tỷ lệ điều trị thành công bệnh lý hiểm nghèo, và đem bác sĩ giỏi đến gần hơn với mọi gia đình.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Khối 3: Giá trị cốt lõi (Core Values) -->
+        <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold text-sky-500 uppercase tracking-widest block mb-2">Giá trị cốt lõi</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Kim Chỉ Nam Cho Mọi Hoạt Động</h2>
+                <div class="w-12 h-1 bg-sky-500 mx-auto rounded-full mt-3"></div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="text-center p-6 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                    <div class="w-14 h-14 bg-rose-50 text-rose-500 rounded-full flex items-center justify-center text-xl mx-auto mb-4"><i class="fa-solid fa-heart"></i></div>
+                    <h4 class="font-bold text-slate-900 mb-2">Tận Tâm (Compassion)</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Luôn lắng nghe, thấu cảm và coi bệnh nhân như người thân ruột thịt trong nhà.</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                    <div class="w-14 h-14 bg-amber-50 text-amber-500 rounded-full flex items-center justify-center text-xl mx-auto mb-4"><i class="fa-solid fa-award"></i></div>
+                    <h4 class="font-bold text-slate-900 mb-2">Chính Trực (Integrity)</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Minh bạch trong chi phí, phác đồ điều trị, đề cao y đức của người thầy thuốc.</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                    <div class="w-14 h-14 bg-indigo-50 text-indigo-500 rounded-full flex items-center justify-center text-xl mx-auto mb-4"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h4 class="font-bold text-slate-900 mb-2">Đổi Mới (Innovation)</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Không ngừng cập nhật và nghiên cứu các giải pháp Trí tuệ Nhân tạo mới.</p>
+                </div>
+                <div class="text-center p-6 bg-white rounded-2xl border border-slate-100 shadow-sm">
+                    <div class="w-14 h-14 bg-teal-50 text-teal-500 rounded-full flex items-center justify-center text-xl mx-auto mb-4"><i class="fa-solid fa-users"></i></div>
+                    <h4 class="font-bold text-slate-900 mb-2">Hợp Lực (Collaboration)</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Kết nối mạng lưới giáo sư, chuyên gia đa quốc gia để hội chẩn ca bệnh khó.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Khối 4: Ý kiến khách hàng (Testimonials) -->
+        <section class="bg-slate-900 text-white py-16">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-12">
+                    <h2 class="text-2xl sm:text-3xl font-bold">Khách Hàng Nói Về Chúng Tôi</h2>
+                    <p class="text-slate-400 text-xs sm:text-sm mt-2">Niềm tin và sự phục hồi của bạn là động lực lớn nhất của HealthTech</p>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700/50 relative">
+                        <i class="fa-solid fa-quote-left text-3xl text-sky-500/20 absolute top-4 left-4"></i>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4 relative z-10">"Tôi đã thử dùng tính năng chẩn đoán hình ảnh bằng AI kết hợp Telehealth của viện. Kết quả trả về cực kỳ nhanh, bác sĩ giải thích cặn kẽ qua video call giúp một người ở xa như tôi tiết kiệm được rất nhiều chi phí đi lại."</p>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 rounded-full bg-slate-600 flex items-center justify-center font-bold text-sky-400 text-sm">H</div>
+                            <div>
+                                <h4 class="text-sm font-bold">Anh Nguyễn Hoàng Nam</h4>
+                                <p class="text-[11px] text-slate-400">Bệnh nhân tại Đà Nẵng</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-slate-800 p-6 rounded-2xl border border-slate-700/50 relative">
+                        <i class="fa-solid fa-quote-left text-3xl text-sky-500/20 absolute top-4 left-4"></i>
+                        <p class="text-slate-300 text-sm leading-relaxed mb-4 relative z-10">"Khoa Nhi ở đây phục vụ rất chu đáo. Cơ sở vật chất sạch sẽ, các bác sĩ dỗ bé rất khéo nên con tôi không bị sợ hãi khi đi tiêm chủng dịch vụ trọn gói."</p>
+                        <div class="flex items-center space-x-3">
+                            <div class="w-10 h-10 rounded-full bg-slate-600 flex items-center justify-center font-bold text-emerald-400 text-sm">M</div>
+                            <div>
+                                <h4 class="text-sm font-bold">Chị Vũ Thu Minh</h4>
+                                <p class="text-[11px] text-slate-400">Phụ huynh bé Gia Bảo (TP.HCM)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER (ĐỒNG BỘ TRANG CHỦ) -->
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 w-full">
+        <div class="mx-auto max-w-7xl px-4 pt-16 pb-8 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="bg-sky-500 text-white p-2 rounded-lg"><i class="fa-solid fa-house-medical text-lg"></i></div>
+                        <span class="text-xl font-bold tracking-tight text-white">HealthTech</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">Chăm sóc sức khỏe toàn diện với tiêu chuẩn quốc tế. Đội ngũ y bác sĩ đầu ngành, công nghệ y khoa hiện đại hàng đầu.</p>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider border-l-4 border-sky-500 pl-3 mb-4">Dịch vụ cốt lõi</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="chuyen-khoa.html" class="hover:text-sky-400 transition-colors">Khám sức khỏe tổng quát</a></li>
+                        <li><a href="chuyen-khoa.html" class="hover:text-sky-400 transition-colors">Tầm soát ung thư sớm</a></li>
+                        <li><a href="chuyen-khoa.html" class="hover:text-sky-400 transition-colors">Chăm sóc thai sản trọn gói</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider border-l-4 border-sky-500 pl-3 mb-4">Hỗ trợ khách hàng</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#" class="hover:text-sky-400 transition-colors">Quy trình nhập viện</a></li>
+                        <li><a href="#" class="hover:text-sky-400 transition-colors">Chính sách bảo mật</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider border-l-4 border-sky-500 pl-3 mb-4">Liên hệ</h3>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start"><i class="fa-solid fa-location-dot text-sky-500 mt-1 mr-3 flex-shrink-0"></i><span>123 Đường Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh</span></li>
+                        <li class="flex items-center"><i class="fa-solid fa-phone text-sky-500 mr-3 flex-shrink-0"></i><span>Hotline: 1900 xxxx</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 text-center text-xs text-slate-500">
+                <p>&copy; 2026 HealthTech Hospital. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

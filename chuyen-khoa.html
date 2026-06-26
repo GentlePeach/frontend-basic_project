@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chuyên khoa chuyên sâu - HealthTech Hospital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-slate-50 flex flex-col min-h-screen justify-between relative">
+
+    <!-- HEADER ĐỒNG BỘ TRANG CHỦ -->
+    <header class="w-full bg-white shadow-sm sticky top-0 z-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between">
+                <div class="flex flex-shrink-0 items-center">
+                    <a href="index.html" class="flex items-center">
+                        <div>
+                            <span class="text-xl font-bold tracking-tight text-slate-800 block leading-none">HealthTech</span>
+                            <span class="text-[10px] text-sky-500 tracking-widest uppercase font-semibold">Bệnh viện quốc tế</span>
+                        </div>
+                    </a>
+                </div>
+
+                <nav class="hidden lg:flex space-x-8 font-medium text-slate-600">
+                    <a href="index.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Trang chủ</a>
+                    <a href="gioi-thieu.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Giới thiệu</a>
+
+                    <!-- MENU DROPDOWN CHUYÊN KHOA -->
+                    <div class="relative group">
+                        <button class="text-sky-600 border-b-2 border-sky-500 flex items-center space-x-1 px-1 py-2 text-sm font-semibold">
+                            <span>Chuyên khoa</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
+                        </button>
+                        <div class="absolute top-full left-0 w-64 bg-white border border-slate-100 shadow-xl rounded-xl py-2 mt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <a href="#tim-mach" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Tim Mạch</a>
+                            <a href="#nhi" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Nhi</a>
+                            <a href="#san-phu" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Sản Phụ</a>
+                            <a href="#ai-tech" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Xét nghiệm & Chẩn đoán bằng AI</a>
+                        </div>
+                    </div>
+
+                    <a href="bac-si.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Đội ngũ bác sĩ</a>
+                    <a href="tin-tuc.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Tin tức</a>
+                    <a href="lien-he.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Liên hệ</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <a href="index.html#booking-section" class="hidden sm:inline-flex items-center justify-center rounded-xl bg-sky-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-sky-200 hover:bg-sky-600 transition-all">
+                        <i class="fa-solid fa-calendar-check mr-2"></i> Đặt lịch khám
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG SIÊU MỞ RỘNG -->
+    <main class="flex-1 w-full space-y-24 py-16">
+        
+        <!-- Khối Tiêu Đề -->
+        <div class="text-center mx-auto max-w-3xl px-4">
+            <span class="text-xs font-bold text-sky-500 uppercase tracking-widest block mb-2">Hệ thống chuyên khoa mũi nhọn</span>
+            <h1 class="text-3xl sm:text-4xl font-bold text-slate-900">Dịch Vụ Y Tế Đẳng Cấp Quốc Tế</h1>
+            <p class="text-slate-500 mt-3 text-sm sm:text-base leading-relaxed">Sự kết hợp hoàn hảo giữa đội ngũ chuyên gia đầu ngành giàu kinh nghiệm và hệ thống trang thiết bị chẩn đoán tự động hóa, ứng dụng Trí tuệ nhân tạo (AI).</p>
+            <div class="w-12 h-1 bg-sky-500 mx-auto rounded-full mt-4"></div>
+        </div>
+
+        <!-- KHỐI 1: QUY TRÌNH KHÁM BỆNH 6 BƯỚC (Thêm mới) -->
+        <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 bg-white py-12 rounded-3xl border border-slate-100 shadow-sm">
+            <div class="text-center mb-10">
+                <h2 class="text-xl font-bold text-slate-950">Quy Trình Khám Chữa Bệnh Chuẩn Quốc Tế</h2>
+                <p class="text-slate-400 text-xs mt-1">Nhanh chóng - Khép kín - Tiết kiệm thời gian</p>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-6 text-center">
+                <div class="space-y-2">
+                    <div class="w-12 h-12 bg-sky-50 text-sky-500 rounded-full flex items-center justify-center font-bold text-sm mx-auto">1</div>
+                    <h4 class="font-semibold text-xs text-slate-800">Đặt lịch trực tuyến</h4>
+                </div>
+                <div class="space-y-2">
+                    <div class="w-12 h-12 bg-sky-50 text-sky-500 rounded-full flex items-center justify-center font-bold text-sm mx-auto">2</div>
+                    <h4 class="font-semibold text-xs text-slate-800">Tiếp đón tại viện</h4>
+                </div>
+                <div class="space-y-2">
+                    <div class="w-12 h-12 bg-sky-50 text-sky-500 rounded-full flex items-center justify-center font-bold text-sm mx-auto">3</div>
+                    <h4 class="font-semibold text-xs text-slate-800">Khám lâm sàng</h4>
+                </div>
+                <div class="space-y-2">
+                    <div class="w-12 h-12 bg-sky-50 text-sky-500 rounded-full flex items-center justify-center font-bold text-sm mx-auto">4</div>
+                    <h4 class="font-semibold text-xs text-slate-800">AI hỗ trợ cận lâm sàng</h4>
+                </div>
+                <div class="space-y-2">
+                    <div class="w-12 h-12 bg-sky-50 text-sky-500 rounded-full flex items-center justify-center font-bold text-sm mx-auto">5</div>
+                    <h4 class="font-semibold text-xs text-slate-800">Bác sĩ tư vấn phác đồ</h4>
+                </div>
+                <div class="space-y-2">
+                    <div class="w-12 h-12 bg-emerald-50 text-emerald-500 rounded-full flex items-center justify-center font-bold text-sm mx-auto"><i class="fa-solid fa-check"></i></div>
+                    <h4 class="font-semibold text-xs text-slate-800">Chăm sóc sau khám</h4>
+                </div>
+            </div>
+        </section>
+
+        <!-- KHỐI 2: CHI TIẾT CÁC PHẦN CON CHUYÊN KHOA SÂU -->
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-28">
+            
+            <!-- 1. Khoa Tim Mạch -->
+            <section id="tim-mach" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start border-b border-slate-200/60 pb-20">
+                <div class="lg:col-span-5 rounded-2xl overflow-hidden shadow-md h-[380px] sticky top-28">
+                    <img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover" alt="Tim mạch">
+                </div>
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center space-x-2 bg-sky-50 text-sky-600 px-3 py-1.5 rounded-xl text-xs font-semibold">
+                        <i class="fa-solid fa-heart-pulse"></i> <span>Trung tâm Tim mạch kỹ thuật cao</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Khoa Tim Mạch</h2>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">Khoa Tim mạch là một trong những thế mạnh hàng đầu tại HealthTech, chuyên sâu tầm soát, chẩn đoán và điều trị toàn diện các bệnh lý tim bẩm sinh, mạch vành, suy tim và can thiệp mạch máu bằng kỹ thuật ít xâm lấn tân tiến.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-2 border-b pb-1 border-slate-100"><i class="fa-solid fa-stethoscope text-sky-500 mr-1"></i> Dịch vụ chuyên sâu</h4>
+                            <ul class="space-y-1.5 text-xs text-slate-500">
+                                <li>• Điều trị bệnh mạch vành, hẹp van tim</li>
+                                <li>• Đặt máy tạo nhịp, quản lý huyết áp mãn tính</li>
+                                <li>• Tầm soát nguy cơ đột quỵ sớm</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-2 border-b pb-1 border-slate-100"><i class="fa-solid fa-microscope text-sky-500 mr-1"></i> Trang thiết bị hiện đại</h4>
+                            <ul class="space-y-1.5 text-xs text-slate-500">
+                                <li>• Máy siêu âm tim chuyên dụng GE Vivid E95</li>
+                                <li>• Hệ thống chụp mạch máu số hóa xóa nền DSA</li>
+                                <li>• Thiết bị ECG Holter 24 giờ liên tục</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-4">
+                        <p class="text-xs text-slate-400"><i class="fa-solid fa-user-tie text-sky-500 mr-1"></i> Phụ trách bởi: <strong>PGS.TS Nguyễn Văn An</strong> cùng 15 chuyên gia.</p>
+                        <a href="index.html#booking-section" class="px-5 py-2.5 bg-sky-500 hover:bg-sky-600 text-white rounded-xl text-xs font-bold shadow-sm transition-all">Đặt lịch chuyên khoa</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Khoa Nhi -->
+            <section id="nhi" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start border-b border-slate-200/60 pb-20">
+                <div class="lg:col-span-5 lg:order-last rounded-2xl overflow-hidden shadow-md h-[380px] sticky top-28">
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover" alt="Khoa Nhi">
+                </div>
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center space-x-2 bg-teal-50 text-teal-600 px-3 py-1.5 rounded-xl text-xs font-semibold">
+                        <i class="fa-solid fa-children"></i> <span>Không gian khám chữa bệnh thân thiện</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Khoa Nhi</h2>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">Thiết kế theo tiêu chuẩn mô hình "Bệnh viện không sợ hãi", khoa Nhi mang đến không gian vui chơi sáng tạo và dịch vụ chăm sóc y tế hoàn hảo cho trẻ từ sơ sinh tới độ tuổi thiếu niên.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-2 border-b pb-1 border-slate-100"><i class="fa-solid fa-baby text-teal-500 mr-1"></i> Dịch vụ chuyên sâu</h4>
+                            <ul class="space-y-1.5 text-xs text-slate-500">
+                                <li>• Khám và điều trị bệnh lý nội nhi tổng quát</li>
+                                <li>• Trung tâm tiêm chủng vắc-xin trọn gói an toàn</li>
+                                <li>• Khám sàng lọc vi chất, tư vấn suy dinh dưỡng</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-2 border-b pb-1 border-slate-100"><i class="fa-solid fa-kit-medical text-teal-500 mr-1"></i> Tiện ích cao cấp</h4>
+                            <ul class="space-y-1.5 text-xs text-slate-500">
+                                <li>• Phòng nội trú cao cấp đầy đủ tiện nghi cho mẹ và bé</li>
+                                <li>• Khu vui chơi giảm căng thẳng tâm lý trước tiêm</li>
+                                <li>• Hệ thống lọc khuẩn không khí vô trùng trung tâm</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-4">
+                        <p class="text-xs text-slate-400"><i class="fa-solid fa-user-tie text-teal-500 mr-1"></i> Phụ trách bởi: <strong>ThS.BS Trần Thị B</strong>.</p>
+                        <a href="index.html#booking-section" class="px-5 py-2.5 bg-teal-500 hover:bg-teal-600 text-white rounded-xl text-xs font-bold shadow-sm transition-all">Đặt lịch chuyên khoa</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 3. Khoa Sản Phụ -->
+            <section id="san-phu" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start border-b border-slate-200/60 pb-20">
+                <div class="lg:col-span-5 rounded-2xl overflow-hidden shadow-md h-[380px] sticky top-28">
+                    <img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover" alt="Sản phụ khoa">
+                </div>
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center space-x-2 bg-pink-50 text-pink-600 px-3 py-1.5 rounded-xl text-xs font-semibold">
+                        <i class="fa-solid fa-person-pregnant"></i> <span>Chăm sóc trọn đời phụ nữ</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Khoa Sản Phụ Khoa</h2>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">Mang lại dịch vụ y tế an toàn, hạnh phúc trọn vẹn trong hành trình làm mẹ. Thai sản trọn gói khép kín từ lúc mang thai, siêu âm dị tật, sinh nở không đau đến theo dõi hậu sản chu đáo.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-2 border-b pb-1 border-slate-100"><i class="fa-solid fa-hand-holding-heart text-pink-500 mr-1"></i> Dịch vụ chuyên sâu</h4>
+                            <ul class="space-y-1.5 text-xs text-slate-500">
+                                <li>• Theo dõi thai sản nguy cơ cao, sinh không đau</li>
+                                <li>• Tầm soát ung thư vú, ung thư cổ tử cung</li>
+                                <li>• Khám, tư vấn hiếm muộn, hỗ trợ sinh sản</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-2 border-b pb-1 border-slate-100"><i class="fa-solid fa-wand-magic-sparkles text-pink-500 mr-1"></i> Kỹ thuật hiện đại</h4>
+                            <ul class="space-y-1.5 text-xs text-slate-500">
+                                <li>• Máy siêu âm sản khoa Voluson E10 hàng đầu thế giới</li>
+                                <li>• Phòng sinh gia đình cao cấp chuẩn 5 sao</li>
+                                <li>• Hệ thống giường sinh đa năng điều khiển điện tử</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-4">
+                        <p class="text-xs text-slate-400"><i class="fa-solid fa-user-tie text-pink-500 mr-1"></i> Phụ trách bởi: <strong>BS.CKII Lê Văn C</strong>.</p>
+                        <a href="index.html#booking-section" class="px-5 py-2.5 bg-pink-500 hover:bg-pink-600 text-white rounded-xl text-xs font-bold shadow-sm transition-all">Đặt lịch chuyên khoa</a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 4. Xét nghiệm & Chẩn đoán bằng AI -->
+            <section id="ai-tech" class="scroll-mt-24 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start pb-10">
+                <div class="lg:col-span-5 lg:order-last rounded-2xl overflow-hidden shadow-md h-[380px] sticky top-28">
+                    <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=600&q=80" class="w-full h-full object-cover" alt="AI Diagnosis">
+                </div>
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="inline-flex items-center space-x-2 bg-purple-50 text-purple-600 px-3 py-1.5 rounded-xl text-xs font-semibold">
+                        <i class="fa-solid fa-brain"></i> <span>Đột phá Công nghệ Y học tương lai</span>
+                    </div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900">Xét nghiệm & Chẩn đoán hình ảnh AI</h2>
+                    <p class="text-slate-600 leading-relaxed text-sm sm:text-base">Trọng tâm số hóa của viện — Hệ thống AI thông minh kết nối máy quét MRI/CT tự động phát hiện, khoanh vùng và phân tích các tổn thương, khối u nhỏ nhất ở giai đoạn sớm, giúp bác sĩ lập phác đồ chính xác tuyệt đối.</p>
+                    
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 bg-white p-6 rounded-2xl border border-slate-100 shadow-sm">
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-2 border-b pb-1 border-slate-100"><i class="fa-solid fa-robot text-purple-500 mr-1"></i> Giải pháp số</h4>
+                            <ul class="space-y-1.5 text-xs text-slate-500">
+                                <li>• Đọc kết quả phim X-Quang phổi, MRI não trong 30 giây</li>
+                                <li>• Trả kết quả xét nghiệm mã hóa bảo mật qua App</li>
+                                <li>• Mô phỏng phác đồ điều trị ung thư cá nhân hóa</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-slate-800 mb-2 border-b pb-1 border-slate-100"><i class="fa-solid fa-server text-purple-500 mr-1"></i> Hệ thống máy quét</h4>
+                            <ul class="space-y-1.5 text-xs text-slate-500">
+                                <li>• Hệ thống cộng hưởng từ MRI 3.0 Tesla đỉnh cao</li>
+                                <li>• Máy chụp cắt lớp vi tính CT Scanner 512 lát cắt</li>
+                                <li>• Máy xét nghiệm tự động hóa hoàn toàn sinh hóa miễn dịch</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between pt-4">
+                        <p class="text-xs text-slate-400"><i class="fa-solid fa-user-tie text-purple-500 mr-1"></i> Phụ trách bởi: <strong>ThS.BS Phạm Thị D</strong>.</p>
+                        <a href="index.html#booking-section" class="px-5 py-2.5 bg-purple-500 hover:bg-purple-600 text-white rounded-xl text-xs font-bold shadow-sm transition-all">Trải nghiệm công cụ AI</a>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- FOOTER ĐỒNG BỘ TRANG CHỦ -->
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 w-full">
+        <div class="mx-auto max-w-7xl px-4 pt-16 pb-8 sm:px-6 lg:px-8">
+            <div class="border-t border-slate-800 pt-8 text-center text-xs text-slate-500">
+                <p>&copy; 2026 HealthTech Hospital. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

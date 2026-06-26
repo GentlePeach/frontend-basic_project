@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Đội ngũ bác sĩ chuyên gia - HealthTech Hospital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-slate-50 flex flex-col min-h-screen justify-between relative">
+
+    <!-- HEADER ĐỒNG BỘ TRANG CHỦ -->
+    <header class="w-full bg-white shadow-sm sticky top-0 z-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between">
+                <div class="flex flex-shrink-0 items-center">
+                    <a href="index.html" class="flex items-center">
+                        <div>
+                            <span class="text-xl font-bold tracking-tight text-slate-800 block leading-none">HealthTech</span>
+                            <span class="text-[10px] text-sky-500 tracking-widest uppercase font-semibold">Bệnh viện quốc tế</span>
+                        </div>
+                    </a>
+                </div>
+
+                <nav class="hidden lg:flex space-x-8 font-medium text-slate-600">
+                    <a href="index.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Trang chủ</a>
+                    <a href="gioi-thieu.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Giới thiệu</a>
+
+                    <!-- MENU DROPDOWN CHUYÊN KHOA -->
+                    <div class="relative group">
+                        <button class="hover:text-sky-600 flex items-center space-x-1 px-1 py-2 text-sm font-medium text-slate-600">
+                            <span>Chuyên khoa</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
+                        </button>
+                        <div class="absolute top-full left-0 w-64 bg-white border border-slate-100 shadow-xl rounded-xl py-2 mt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <a href="chuyen-khoa.html#tim-mach" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Tim Mạch</a>
+                            <a href="chuyen-khoa.html#nhi" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Nhi</a>
+                            <a href="chuyen-khoa.html#san-phu" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Sản Phụ</a>
+                            <a href="chuyen-khoa.html#ai-tech" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Xét nghiệm & Chẩn đoán bằng AI</a>
+                        </div>
+                    </div>
+
+                    <a href="bac-si.html" class="text-sky-600 border-b-2 border-sky-500 px-1 py-2 text-sm font-semibold">Đội ngũ bác sĩ</a>
+                    <a href="tin-tuc.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Tin tức</a>
+                    <a href="lien-he.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Liên hệ</a>
+                </nav>
+
+                <div class="flex items-center space-x-4">
+                    <a href="index.html#booking-section" class="hidden sm:inline-flex items-center justify-center rounded-xl bg-sky-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-sky-200 hover:bg-sky-600 transition-all">
+                        <i class="fa-solid fa-calendar-check mr-2"></i> Đặt lịch khám
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT MỞ RỘNG -->
+    <main class="flex-1 w-full space-y-12 pb-24">
+        
+        <!-- Khối 1: Hero Banner của trang bác sĩ -->
+        <section class="bg-gradient-to-r from-slate-900 via-slate-800 to-sky-950 text-white py-16">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+                <div class="max-w-2xl space-y-4">
+                    <span class="text-xs font-bold text-sky-400 uppercase tracking-widest block">Tinh hoa Y học Việt Nam</span>
+                    <h1 class="text-3xl sm:text-4xl font-bold">Hội Tụ Đội Ngũ Giáo Sư, Tiến Sĩ, Bác Sĩ Đầu Ngành</h1>
+                    <p class="text-slate-300 text-sm sm:text-base leading-relaxed">100% chuyên gia tại HealthTech có chứng chỉ quốc tế, giàu kinh nghiệm lâm sàng và luôn tiên phong ứng dụng công nghệ số vào điều trị bảo vệ sức khỏe người bệnh.</p>
+                </div>
+                <!-- Thanh tìm kiếm / Lọc nhanh trực quan -->
+                <div class="bg-white/10 p-4 rounded-2xl backdrop-blur-md border border-white/10 w-full md:w-96 space-y-3">
+                    <div class="relative">
+                        <input type="text" class="w-full bg-white/90 text-slate-800 pl-10 pr-4 py-2.5 rounded-xl text-sm outline-none focus:ring-2 focus:ring-sky-400" placeholder="Tìm tên bác sĩ...">
+                        <i class="fa-solid fa-magnifying-glass text-slate-400 absolute left-3 top-3.5 text-xs"></i>
+                    </div>
+                    <select class="w-full bg-white/90 text-slate-800 px-3 py-2.5 rounded-xl text-sm outline-none focus:ring-2 focus:ring-sky-400">
+                        <option>--- Lọc theo chuyên khoa ---</option>
+                        <option>Khoa Tim Mạch</option>
+                        <option>Khoa Nhi</option>
+                        <option>Khoa Sản Phụ Khoa</option>
+                        <option>Xét nghiệm & Chẩn đoán AI</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- Khối 2: Danh sách Bác sĩ chi tiết -->
+        <section class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 gap-8">
+                
+                <!-- Bác sĩ 1: Khoa Tim Mạch -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-sm flex flex-col lg:flex-row gap-8 items-start hover:shadow-md transition-all">
+                    <div class="w-full lg:w-48 h-48 rounded-2xl overflow-hidden shadow-inner bg-slate-50 flex-shrink-0 relative">
+                        <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=400&h=400&q=80" alt="Bác sĩ" class="w-full h-full object-cover object-top">
+                        <span class="absolute bottom-3 right-3 bg-emerald-500 text-white text-[10px] px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 bg-white rounded-full animate-ping"></span> Trực tuyến
+                        </span>
+                    </div>
+                    <div class="flex-1 space-y-4 w-full">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="text-xs font-bold px-2.5 py-1 bg-sky-50 text-sky-600 rounded-lg">Khoa Tim Mạch</span>
+                            <span class="text-xs font-medium text-slate-400"><i class="fa-solid fa-award text-amber-500 mr-1"></i> Thầy thuốc ưu tú</span>
+                        </div>
+                        <div>
+                            <h2 class="text-xl font-bold text-slate-900">Thầy thuốc Nhân dân, PGS. TS. Bác sĩ Nguyễn Văn An</h2>
+                            <p class="text-xs text-slate-400 mt-1"><i class="fa-solid fa-graduation-cap mr-1"></i> Học vị: Phó Giáo sư, Tiến sĩ Y khoa — Kinh nghiệm: 25 năm</p>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Nguyên Trưởng khoa Nội tim mạch tại Bệnh viện Bạch Mai. Chuyên gia có bàn tay vàng trong can thiệp tim mạch, đặt stent mạch vành và điều trị chuyên sâu bệnh lý mạch máu phức tạp bằng kỹ thuật ít xâm lấn.</p>
+                        
+                        <div class="bg-slate-50 p-4 rounded-xl text-xs text-slate-500 grid grid-cols-1 sm:grid-cols-2 gap-4 border border-slate-100/60">
+                            <div><strong><i class="fa-solid fa-building-columns text-sky-500 mr-1"></i> Quá trình đào tạo:</strong> Tu nghiệp chuyên sâu về Tim mạch can thiệp tại Đại học Paris Descartes (Pháp).</div>
+                            <div><strong><i class="fa-solid fa-calendar-days text-sky-500 mr-1"></i> Lịch tư vấn trực tuyến:</strong> Thứ 2 - Thứ 6 (14:00 - 17:00). Hỗ trợ đặt lịch khẩn cấp qua AI.</div>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                            <div class="flex items-center gap-1 text-sm font-medium text-amber-500">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span class="text-slate-900 ml-1">5.0</span><span class="text-slate-400 font-normal text-xs">(142 đánh giá thực tế)</span>
+                            </div>
+                            <div class="flex gap-3">
+                                <button class="px-4 py-2 border border-slate-200 text-slate-600 hover:border-sky-500 hover:text-sky-600 rounded-xl text-xs font-semibold bg-white transition-all">Nhắn tin tư vấn</button>
+                                <a href="index.html#booking-section" class="px-5 py-2 bg-sky-500 hover:bg-sky-600 text-white rounded-xl text-xs font-bold shadow-sm transition-all flex items-center"><i class="fa-regular fa-calendar-check mr-1.5"></i> Đặt lịch khám trực tiếp</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bác sĩ 2: Khoa Nhi -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-sm flex flex-col lg:flex-row gap-8 items-start hover:shadow-md transition-all">
+                    <div class="w-full lg:w-48 h-48 rounded-2xl overflow-hidden shadow-inner bg-slate-50 flex-shrink-0 relative">
+                        <img src="https://images.unsplash.com/photo-1594824436951-7f12bc5744a5?auto=format&fit=crop&w=400&h=400&q=80" alt="Bác sĩ" class="w-full h-full object-cover object-top">
+                        <span class="absolute bottom-3 right-3 bg-emerald-500 text-white text-[10px] px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
+                            <span class="w-1.5 h-1.5 bg-white rounded-full animate-ping"></span> Trực tuyến
+                        </span>
+                    </div>
+                    <div class="flex-1 space-y-4 w-full">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="text-xs font-bold px-2.5 py-1 bg-teal-50 text-teal-600 rounded-lg">Khoa Nhi Khoa</span>
+                        </div>
+                        <div>
+                            <h2 class="text-xl font-bold text-slate-900">Thạc sĩ, Bác sĩ Chuyên khoa II Trần Thị B</h2>
+                            <p class="text-xs text-slate-400 mt-1"><i class="fa-solid fa-graduation-cap mr-1"></i> Học vị: Thạc sĩ, BSCKII — Kinh nghiệm: 15 năm</p>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Cựu phó khoa Nhi Bệnh viện Nhi Đồng 1. Bác sĩ nổi tiếng mát tay trong việc điều trị các bệnh lý viêm hô hấp cấp tính, dị ứng thực phẩm, tư vấn phác đồ phát triển toàn diện cả thể chất lẫn tâm lý cho trẻ nhỏ.</p>
+                        
+                        <div class="bg-slate-50 p-4 rounded-xl text-xs text-slate-500 grid grid-cols-1 sm:grid-cols-2 gap-4 border border-slate-100/60">
+                            <div><strong><i class="fa-solid fa-building-columns text-teal-500 mr-1"></i> Quá trình đào tạo:</strong> Tốt nghiệp Bác sĩ nội trú xuất sắc Đại học Y Dược TP.HCM, hoàn thành chứng chỉ Nhi khoa nâng cao tại Melbourne (Úc).</div>
+                            <div><strong><i class="fa-solid fa-calendar-days text-teal-500 mr-1"></i> Lịch tư vấn trực tuyến:</strong> Thứ 2 - Thứ 7 (08:00 - 11:30). Đặt trước để tránh đợi lâu.</div>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                            <div class="flex items-center gap-1 text-sm font-medium text-amber-500">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span class="text-slate-900 ml-1">4.9</span><span class="text-slate-400 font-normal text-xs">(98 đánh giá thực tế)</span>
+                            </div>
+                            <div class="flex gap-3">
+                                <button class="px-4 py-2 border border-slate-200 text-slate-600 hover:border-teal-500 hover:text-teal-600 rounded-xl text-xs font-semibold bg-white transition-all">Nhắn tin tư vấn</button>
+                                <a href="index.html#booking-section" class="px-5 py-2 bg-teal-500 hover:bg-teal-600 text-white rounded-xl text-xs font-bold shadow-sm transition-all flex items-center"><i class="fa-regular fa-calendar-check mr-1.5"></i> Đặt lịch khám trực tiếp</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bác sĩ 3: Khoa Sản Phụ -->
+                <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-100 shadow-sm flex flex-col lg:flex-row gap-8 items-start hover:shadow-md transition-all">
+                    <div class="w-full lg:w-48 h-48 rounded-2xl overflow-hidden shadow-inner bg-slate-50 flex-shrink-0 relative">
+                        <img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=400&h=400&q=80" alt="Bác sĩ" class="w-full h-full object-cover object-top">
+                        <span class="absolute bottom-3 right-3 bg-slate-400 text-white text-[10px] px-2 py-0.5 rounded-full font-bold flex items-center gap-1">
+                            Bận lịch khám
+                        </span>
+                    </div>
+                    <div class="flex-1 space-y-4 w-full">
+                        <div class="flex flex-wrap items-center gap-2">
+                            <span class="text-xs font-bold px-2.5 py-1 bg-pink-50 text-pink-600 rounded-lg">Khoa Sản Phụ Khoa</span>
+                        </div>
+                        <div>
+                            <h2 class="text-xl font-bold text-slate-900">Bác sĩ Chuyên khoa II Lê Văn C</h2>
+                            <p class="text-xs text-slate-400 mt-1"><i class="fa-solid fa-graduation-cap mr-1"></i> Học vị: Bác sĩ CKII — Kinh nghiệm: 18 năm</p>
+                        </div>
+                        <p class="text-slate-600 text-sm leading-relaxed">Chuyên gia hàng đầu trong lĩnh vực sản bệnh lý nguy cơ cao, chăm sóc thai sản trọn gói và phẫu thuật nội soi phụ khoa. Bác sĩ đã đồng hành, hỗ trợ vượt cạn thành công cho hơn 5.000 sản phụ khỏe mạnh.</p>
+                        
+                        <div class="bg-slate-50 p-4 rounded-xl text-xs text-slate-500 grid grid-cols-1 sm:grid-cols-2 gap-4 border border-slate-100/60">
+                            <div><strong><i class="fa-solid fa-building-columns text-pink-500 mr-1"></i> Quá trình đào tạo:</strong> Tốt nghiệp Chuyên khoa II Sản phụ khoa Đại học Y Hà Nội, chứng chỉ Thụ tinh nhân tạo IVF tại Singapore.</div>
+                            <div><strong><i class="fa-solid fa-calendar-days text-pink-500 mr-1"></i> Lịch tư vấn trực tuyến:</strong> Thứ 3 - Thứ 5 - Chủ nhật (09:00 - 16:00).</div>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-between gap-4 pt-2">
+                            <div class="flex items-center gap-1 text-sm font-medium text-amber-500">
+                                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                                <span class="text-slate-900 ml-1">4.8</span><span class="text-slate-400 font-normal text-xs">(210 đánh giá thực tế)</span>
+                            </div>
+                            <div class="flex gap-3">
+                                <button class="px-4 py-2 border border-slate-200 text-slate-600 hover:border-pink-500 hover:text-pink-600 rounded-xl text-xs font-semibold bg-white transition-all">Nhắn tin tư vấn</button>
+                                <a href="index.html#booking-section" class="px-5 py-2 bg-pink-500 hover:bg-pink-600 text-white rounded-xl text-xs font-bold shadow-sm transition-all flex items-center"><i class="fa-regular fa-calendar-check mr-1.5"></i> Đặt lịch khám trực tiếp</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER ĐỒNG BỘ TRANG CHỦ -->
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 w-full">
+        <div class="mx-auto max-w-7xl px-4 pt-16 pb-8 sm:px-6 lg:px-8">
+            <div class="border-t border-slate-800 pt-8 text-center text-xs text-slate-500">
+                <p>&copy; 2026 HealthTech Hospital. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
