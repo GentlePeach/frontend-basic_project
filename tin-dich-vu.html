@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tin Dịch Vụ Khám Chữa Bệnh - HealthTech Hospital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-slate-50 flex flex-col min-h-screen justify-between relative">
+
+    <header class="w-full bg-white shadow-sm sticky top-0 z-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between">
+                <div class="flex flex-shrink-0 items-center"><a href="index.html" class="flex items-center"><div><span class="text-xl font-bold text-slate-800 block leading-none">HealthTech</span><span class="text-[10px] text-sky-500 tracking-widest uppercase font-semibold">Bệnh viện quốc tế</span></div></a></div>
+                <nav class="hidden lg:flex space-x-8 font-medium text-slate-600">
+                    <a href="index.html" class="hover:text-sky-600 px-1 py-2 text-sm">Trang chủ</a>
+                    <a href="gioi-thieu.html" class="hover:text-sky-600 px-1 py-2 text-sm">Giới thiệu</a>
+                    <div class="relative group">
+                        <button class="hover:text-sky-600 flex items-center space-x-1 px-1 py-2 text-sm font-medium text-slate-600"><span>Chuyên khoa</span><i class="fa-solid fa-chevron-down text-[10px]"></i></button>
+                        <div class="absolute top-full left-0 w-64 bg-white border border-slate-100 shadow-xl rounded-xl py-2 mt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <a href="khoa-tim-mach.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Tim Mạch</a>
+                            <a href="khoa-nhi.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Nhi</a>
+                            <a href="khoa-san-phu.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Sản Phụ</a>
+                            <a href="khoa-ai-tech.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Xét nghiệm & CĐHA AI</a>
+                        </div>
+                    </div>
+                    <a href="tin-tuc.html" class="text-sky-600 border-b-2 border-sky-500 px-1 py-2 text-sm font-semibold">Tin tức</a>
+                    <a href="lien-he.html" class="hover:text-sky-600 px-1 py-2 text-sm">Liên hệ</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
+        
+        <!-- TRIPLE TAB SUB-MENU CHUẨN XÁC THEO MẪU MỚI (image_173c5f.png) -->
+        <div class="border-b border-slate-200 pb-4">
+            <h1 class="text-2xl font-bold text-slate-900 inline-block mr-8">TIN TỨC BỆNH VIỆN</h1>
+            <div class="inline-flex space-x-6 text-sm font-medium text-slate-500">
+                <!-- Tab Tin dịch vụ được kích hoạt -->
+                <a href="tin-dich-vu.html" class="text-sky-600 border-b-2 border-sky-500 py-2 font-semibold">Tin dịch vụ</a>
+                <a href="tin-tuc.html" class="hover:text-sky-600 py-2">Tin y tế</a>
+                <a href="y-hoc-thuong-thuc.html" class="hover:text-sky-600 py-2">Y học thường thức</a>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm flex flex-col justify-between group">
+                <div>
+                    <div class="h-44 overflow-hidden"><img src="https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=400&q=80" class="w-full h-full object-cover"></div>
+                    <div class="p-4 space-y-2">
+                        <span class="text-[10px] font-semibold text-sky-500 bg-sky-50 px-2 py-0.5 rounded">Ưu đãi</span>
+                        <h4 class="font-bold text-slate-900 text-sm group-hover:text-sky-500 transition-colors line-clamp-2">Khởi động chương trình thai sản trọn gói 2026 nâng cấp quyền lợi nghỉ dưỡng</h4>
+                        <p class="text-xs text-slate-400 line-clamp-2">Tặng kèm gói sàng lọc thính lực chuyên sâu và lưu trữ máu cuống rốn công nghệ cao cho bé sơ sinh...</p>
+                    </div>
+                </div>
+                <div class="p-4 pt-0 text-[10px] text-slate-400 flex justify-between items-center border-t border-slate-50 mt-2">
+                    <span>28/06/2026</span>
+                    <a href="khoa-san-phu.html" class="text-sky-500 font-semibold hover:underline">Xem gói dịch vụ →</a>
+                </div>
+            </div>
+            
+            <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm flex flex-col justify-between group">
+                <div>
+                    <div class="h-44 overflow-hidden"><img src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=400&q=80" class="w-full h-full object-cover"></div>
+                    <div class="p-4 space-y-2">
+                        <span class="text-[10px] font-semibold text-purple-500 bg-purple-50 px-2 py-0.5 rounded">Tầm soát số</span>
+                        <h4 class="font-bold text-slate-900 text-sm group-hover:text-sky-500 transition-colors line-clamp-2">Công khai bảng giá kiểm tra sức khỏe tổng quát tích hợp trí tuệ nhân tạo AI</h4>
+                        <p class="text-xs text-slate-400 line-clamp-2">Hệ thống quét tự động phân tích nguy cơ xơ vữa động mạch chủ, loãng xương cấp độ I...</p>
+                    </div>
+                </div>
+                <div class="p-4 pt-0 text-[10px] text-slate-400 flex justify-between items-center border-t border-slate-50 mt-2">
+                    <span>27/06/2026</span>
+                    <a href="khoa-ai-tech.html" class="text-sky-500 font-semibold hover:underline">Xem gói dịch vụ →</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-500 py-6 text-center text-xs w-full">
+        <p>&copy; 2026 HealthTech Hospital. Tất cả các quyền được bảo lưu.</p>
+    </footer>
+</body>
+</html>

@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Liên hệ & Bản đồ - HealthTech Hospital</title>
+    <title>Liên hệ hệ thống - HealthTech Hospital</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -11,40 +11,25 @@
 </head>
 <body class="bg-slate-50 flex flex-col min-h-screen justify-between relative">
 
-    <!-- HEADER ĐỒNG BỘ -->
     <header class="w-full bg-white shadow-sm sticky top-0 z-50">
         <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <div class="flex h-20 items-center justify-between">
-                <div class="flex flex-shrink-0 items-center">
-                    <a href="index.html" class="flex items-center">
-                        <div>
-                            <span class="text-xl font-bold tracking-tight text-slate-800 block leading-none">HealthTech</span>
-                            <span class="text-[10px] text-sky-500 tracking-widest uppercase font-semibold">Bệnh viện quốc tế</span>
-                        </div>
-                    </a>
-                </div>
+                <div class="flex flex-shrink-0 items-center"><a href="index.html" class="flex items-center"><div><span class="text-xl font-bold text-slate-800 block leading-none">HealthTech</span><span class="text-[10px] text-sky-500 tracking-widest uppercase font-semibold">Bệnh viện quốc tế</span></div></a></div>
                 <nav class="hidden lg:flex space-x-8 font-medium text-slate-600">
                     <a href="index.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Trang chủ</a>
                     <a href="gioi-thieu.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Giới thiệu</a>
                     <div class="relative group">
-                        <button class="hover:text-sky-600 flex items-center space-x-1 px-1 py-2 text-sm font-medium text-slate-600">
-                            <span>Chuyên khoa</span>
-                            <i class="fa-solid fa-chevron-down text-[10px] transition-transform group-hover:rotate-180"></i>
-                        </button>
+                        <button class="hover:text-sky-600 flex items-center space-x-1 px-1 py-2 text-sm font-medium text-slate-600"><span>Chuyên khoa</span><i class="fa-solid fa-chevron-down text-[10px]"></i></button>
                         <div class="absolute top-full left-0 w-64 bg-white border border-slate-100 shadow-xl rounded-xl py-2 mt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                            <a href="chuyen-khoa.html#tim-mach" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Tim Mạch</a>
-                            <a href="chuyen-khoa.html#nhi" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Nhi</a>
-                            <a href="chuyen-khoa.html#san-phu" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Sản Phụ</a>
-                            <a href="chuyen-khoa.html#ai-tech" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Xét nghiệm & Chẩn đoán bằng AI</a>
+                            <a href="khoa-tim-mach.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Tim Mạch</a>
+                            <a href="khoa-nhi.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Nhi</a>
+                            <a href="khoa-san-phu.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Khoa Sản Phụ</a>
+                            <a href="khoa-ai-tech.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50 hover:text-sky-600">Xét nghiệm & Chẩn đoán bằng AI</a>
                         </div>
                     </div>
-                    <a href="bac-si.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Đội ngũ bác sĩ</a>
                     <a href="tin-tuc.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Tin tức</a>
                     <a href="lien-he.html" class="text-sky-600 border-b-2 border-sky-500 px-1 py-2 text-sm font-semibold">Liên hệ</a>
                 </nav>
-                <div class="flex items-center">
-                    <a href="index.html#booking-section" class="hidden sm:inline-flex items-center justify-center rounded-xl bg-sky-500 px-5 py-2.5 text-sm font-semibold text-white shadow-md hover:bg-sky-600 transition-all">Đặt lịch khám</a>
-                </div>
             </div>
         </div>
     </header>
@@ -137,9 +122,93 @@
         </div>
     </main>
 
-    <!-- FOOTER ĐỒNG BỘ -->
-    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800 w-full text-center py-6 text-xs text-slate-500">
-        <p>&copy; 2026 HealthTech Hospital. Tất cả các quyền được bảo lưu.</p>
+    <footer class="bg-slate-900 text-slate-300 border-t border-slate-800">
+        <div class="mx-auto max-w-7xl px-4 pt-16 pb-8 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-2">
+                        <div class="bg-sky-500 text-white p-2 rounded-lg">
+                            <i class="fa-solid fa-house-medical text-lg"></i>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight text-white">HealthTech</span>
+                    </div>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Chăm sóc sức khỏe toàn diện với tiêu chuẩn quốc tế. Đội ngũ y bác sĩ đầu ngành, công nghệ y khoa hiện đại hàng đầu.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider border-l-4 border-sky-500 pl-3 mb-4">Dịch vụ cốt lõi</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#" class="hover:text-sky-400 transition-colors">Khám sức khỏe tổng quát</a></li>
+                        <li><a href="#" class="hover:text-sky-400 transition-colors">Tầm soát ung thư sớm</a></li>
+                        <li><a href="#" class="hover:text-sky-400 transition-colors">Chăm sóc thai sản trọn gói</a></li>
+                        <li><a href="#" class="hover:text-sky-400 transition-colors">Telehealth & AI Diagnosis</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider border-l-4 border-sky-500 pl-3 mb-4">Hỗ trợ khách hàng</h3>
+                    <ul class="space-y-2.5 text-sm text-slate-400">
+                        <li><a href="#" class="hover:text-sky-400 transition-colors">Quy trình nhập viện</a></li>
+                        <li><a href="#" class="hover:text-sky-400 transition-colors">Chính sách bảo mật</a></li>
+                        <li><a href="#" class="hover:text-sky-400 transition-colors">Lịch làm việc của bác sĩ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider border-l-4 border-sky-500 pl-3 mb-4">Liên hệ</h3>
+                    <ul class="space-y-3 text-sm text-slate-400">
+                        <li class="flex items-start">
+                            <i class="fa-solid fa-location-dot text-sky-500 mt-1 mr-3 flex-shrink-0"></i>
+                            <span>123 Đường Nguyễn Huệ, Quận 1, TP. Hồ Chí Minh</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fa-solid fa-phone text-sky-500 mr-3 flex-shrink-0"></i>
+                            <span>Hotline: 1900 xxxx</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row justify-between items-center text-xs text-slate-500">
+                <p>&copy; 2026 HealthTech Hospital. Tất cả các quyền được bảo lưu.</p>
+            </div>
+        </div>
     </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const slides = document.querySelectorAll("[data-slide]");
+            const indicators = document.querySelectorAll("#indicators button");
+            const prevBtn = document.getElementById("prev-btn");
+            const nextBtn = document.getElementById("next-btn");
+            let currentSlide = 0;
+            const totalSlides = slides.length;
+
+            function showSlide(index) {
+                slides.forEach((slide, i) => {
+                    if (i === index) {
+                        slide.classList.remove("opacity-0", "z-0");
+                        slide.classList.add("opacity-100", "z-10");
+                    } else {
+                        slide.classList.remove("opacity-100", "z-10");
+                        slide.classList.add("opacity-0", "z-0");
+                    }
+                });
+                indicators.forEach((indicator, i) => {
+                    if (i === index) {
+                        indicator.classList.remove("bg-white/50", "w-2.5");
+                        indicator.classList.add("bg-sky-500", "w-8");
+                    } else {
+                        indicator.classList.remove("bg-sky-500", "w-8");
+                        indicator.classList.add("bg-white/50", "w-2.5");
+                    }
+                });
+                currentSlide = index;
+            }
+
+            nextBtn.addEventListener("click", () => showSlide((currentSlide + 1) % totalSlides));
+            prevBtn.addEventListener("click", () => showSlide((currentSlide - 1 + totalSlides) % totalSlides));
+            indicators.forEach((btn, idx) => btn.addEventListener("click", () => showSlide(idx)));
+            setInterval(() => showSlide((currentSlide + 1) % totalSlides), 6000);
+        });
+    </script>
 </body>
 </html>
