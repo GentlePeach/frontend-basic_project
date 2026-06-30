@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Y học thường thức - HealthTech Hospital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>body { font-family: 'Inter', sans-serif; }</style>
+</head>
+<body class="bg-slate-50 flex flex-col min-h-screen justify-between relative">
+
+    <header class="w-full bg-white shadow-sm sticky top-0 z-50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between">
+                <div class="flex flex-shrink-0 items-center">
+                    <a href="index.html" class="flex items-center">
+                        <div>
+                            <span class="text-xl font-bold tracking-tight text-slate-800 block leading-none">HealthTech</span>
+                            <span class="text-[10px] text-sky-500 tracking-widest uppercase font-semibold mt-1 block">Bệnh viện quốc tế</span>
+                        </div>
+                    </a>
+                </div>
+                <nav class="hidden lg:flex space-x-8 font-medium text-slate-600 items-center">
+                    <a href="index.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Trang chủ</a>
+                    <a href="about.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Giới thiệu</a>
+                    <div class="relative group">
+                        <button class="hover:text-sky-600 flex items-center space-x-1 px-1 py-2 text-sm font-medium text-slate-600">
+                            <span>Chuyên khoa</span><i class="fa-solid fa-chevron-down text-[10px]"></i>
+                        </button>
+                        <div class="absolute top-full left-0 w-64 bg-white border border-slate-100 shadow-xl rounded-xl py-2 mt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <a href="cardiology.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Tim Mạch</a>
+                            <a href="pediatrics.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Nhi</a>
+                            <a href="obstetrics.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Sản Phụ</a>
+                            <a href="ai-diagnostics.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Xét nghiệm & CĐHA AI</a>
+                        </div>
+                    </div>
+                    <a href="news.html" class="text-sky-600 border-b-2 border-sky-500 px-1 py-2 text-sm font-semibold">Tin tức</a>
+                    <a href="contact.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Liên hệ</a>
+                </nav>
+                <div class="hidden lg:block">
+                    <a href="contact.html" class="bg-sky-500 hover:bg-sky-600 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-md flex items-center gap-2 transition-all">
+                        <i class="fa-solid fa-calendar-days"></i> Đặt lịch khám
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 space-y-10">
+        
+        <div class="border-b border-slate-200 pb-4">
+            <h1 class="text-2xl font-bold text-slate-900 inline-block mr-8">TIN TỨC BỆNH VIỆN</h1>
+            <div class="inline-flex space-x-6 text-sm font-medium text-slate-500">
+                <a href="service-news.html" class="hover:text-sky-600 py-2">Tin dịch vụ</a>
+                <a href="news.html" class="hover:text-sky-600 py-2">Tin y tế</a>
+                <a href="medical-knowledge.html" class="text-sky-600 border-b-2 border-sky-500 py-2 font-semibold">Y học thường thức</a>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-2xl border border-slate-100 overflow-hidden shadow-sm flex flex-col justify-between group">
+                <div>
+                    <div class="h-44 overflow-hidden"><img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=400&q=80" class="w-full h-full object-cover"></div>
+                    <div class="p-4 space-y-2">
+                        <span class="text-[10px] font-semibold text-amber-500 bg-amber-50 px-2 py-0.5 rounded">Sống khỏe</span>
+                        <h4 class="font-bold text-slate-900 text-sm group-hover:text-sky-500 transition-colors line-clamp-2">5 nguyên tắc vàng bảo vệ hệ tim mạch ổn định cho người cao tuổi</h4>
+                        <p class="text-xs text-slate-400 line-clamp-2">Cẩm nang điều hòa huyết áp, giảm lượng muối natri trong khẩu phần dinh dưỡng hàng ngày...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="bg-slate-900 text-slate-500 py-6 text-center text-xs w-full">
+        <p>&copy; 2026 HealthTech Hospital. Tất cả các quyền được bảo lưu.</p>
+    </footer>
+</body>
+</html>

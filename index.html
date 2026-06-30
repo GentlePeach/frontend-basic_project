@@ -11,43 +11,47 @@
 </head>
 <body class="bg-slate-50 flex flex-col min-h-screen justify-between relative">
 
-    <!-- HEADER ĐỒNG BỘ GỐC (image_6e2e65.png) -->
+    <!-- HEADER TIẾNG ANH - TRANG CHỦ ACTIVE -->
     <header class="w-full bg-white shadow-sm sticky top-0 z-50">
-    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="flex h-20 items-center justify-between">
-            <div class="flex flex-shrink-0 items-center">
-                <a href="index.html" class="flex items-center">
-                    <div>
-                        <span class="text-xl font-bold tracking-tight text-slate-800 block leading-none">HealthTech</span>
-                        <span class="text-[10px] text-sky-500 tracking-widest uppercase font-semibold mt-1 block">Bệnh viện quốc tế</span>
-                    </div>
-                </a>
-            </div>
-            <nav class="hidden lg:flex space-x-8 font-medium text-slate-600 items-center">
-                <a href="index.html" class="text-sky-600 border-b-2 border-sky-500 px-1 py-2 text-sm font-semibold">Trang chủ</a>
-                <a href="gioi-thieu.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Giới thiệu</a>
-                <div class="relative group">
-                    <button class="hover:text-sky-600 flex items-center space-x-1 px-1 py-2 text-sm font-medium text-slate-600">
-                        <span>Chuyên khoa</span><i class="fa-solid fa-chevron-down text-[10px]"></i>
-                    </button>
-                    <div class="absolute top-full left-0 w-64 bg-white border border-slate-100 shadow-xl rounded-xl py-2 mt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
-                        <a href="khoa-tim-mach.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Tim Mạch</a>
-                        <a href="khoa-nhi.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Nhi</a>
-                        <a href="khoa-san-phu.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Sản Phụ</a>
-                        <a href="khoa-ai-tech.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Xét nghiệm & CĐHA AI</a>
-                    </div>
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex h-20 items-center justify-between">
+                <div class="flex flex-shrink-0 items-center">
+                    <a href="index.html" class="flex items-center">
+                        <div>
+                            <span class="text-xl font-bold tracking-tight text-slate-800 block leading-none">HealthTech</span>
+                            <span class="text-[10px] text-sky-500 tracking-widest uppercase font-semibold mt-1 block">Bệnh viện quốc tế</span>
+                        </div>
+                    </a>
                 </div>
-                <a href="tin-tuc.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Tin tức</a>
-                <a href="lien-he.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Liên hệ</a>
-            </nav>
-            <div class="hidden lg:block">
-                <a href="lien-he.html" class="bg-sky-500 hover:bg-sky-600 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-md flex items-center gap-2 transition-all">
-                    <i class="fa-solid fa-calendar-days"></i> Đặt lịch khám
-                </a>
+                <nav class="hidden lg:flex space-x-8 font-medium text-slate-600 items-center">
+                    <a href="index.html" class="text-sky-600 border-b-2 border-sky-500 px-1 py-2 text-sm font-semibold">Trang chủ</a>
+                    <a href="about.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Giới thiệu</a>
+                    
+                    <!-- Dropdown Chuyên Khoa Gốc -->
+                    <div class="relative group">
+                        <button class="hover:text-sky-600 flex items-center space-x-1 px-1 py-2 text-sm font-medium text-slate-600">
+                            <span>Chuyên khoa</span><i class="fa-solid fa-chevron-down text-[10px]"></i>
+                        </button>
+                        <div class="absolute top-full left-0 w-64 bg-white border border-slate-100 shadow-xl rounded-xl py-2 mt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 z-50">
+                            <a href="cardiology.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Tim Mạch</a>
+                            <a href="pediatrics.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Nhi</a>
+                            <a href="obstetrics.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Khoa Sản Phụ</a>
+                            <a href="ai-diagnostics.html" class="block px-4 py-2 text-sm text-slate-700 hover:bg-sky-50">Xét nghiệm & CĐHA AI</a>
+                        </div>
+                    </div>
+                    
+                    <a href="news.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Tin tức</a>
+                    <a href="contact.html" class="hover:text-sky-600 px-1 py-2 text-sm transition-all">Liên hệ</a>
+                </nav>
+                <div class="hidden lg:block">
+                    <a href="contact.html" class="bg-sky-500 hover:bg-sky-600 text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-md flex items-center gap-2 transition-all">
+                        <i class="fa-solid fa-calendar-days"></i> Đặt lịch khám
+                    </a>
+                </div>
             </div>
         </div>
-    </div>
-</header>
+    </header>
+
     <main role="main" class="flex-1">
         
         <div class="relative w-full overflow-hidden bg-slate-900 group" id="hero-carousel">
